@@ -38,3 +38,8 @@ jupyter notebook Bitcoin_Case_Study_Analysis.ipynb
 - The data ends on 20 January 2022, so it does not describe the current market.
 - The dataset was supplied for a course case study and does not fully document how volume was measured.
 - This is descriptive analysis, not a forecast or financial advice.
+
+## License
+
+The code, charts and written analysis are released under the [MIT License](LICENSE).
+The licence does not cover `Bitcoin.csv`, which was supplied for a course.
